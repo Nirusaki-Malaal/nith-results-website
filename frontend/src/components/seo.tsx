@@ -13,6 +13,7 @@ type SeoProps = {
 const BREADCRUMB_LABELS: Record<string, string> = {
   '/about': 'About',
   '/contact': 'Contact',
+  '/faq': 'FAQ',
   '/privacy': 'Privacy Policy',
 };
 

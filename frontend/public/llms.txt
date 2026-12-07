@@ -10,6 +10,7 @@ NITH Results (nithresults.xyz) is an unofficial result portal for students of th
 
 - [Home](https://www.nithresults.xyz/): Search and browse student results with filters for branch, batch, sort order. View SGPA, CGPA, and semester-wise performance charts.
 - [About](https://www.nithresults.xyz/about): Information about the portal, its mission, key features, and available branches.
+- [FAQ](https://www.nithresults.xyz/faq): Answers about the official vs unofficial portal, roll number lookup, SGPA, CGPA, branches and update timing.
 - [Contact](https://www.nithresults.xyz/contact): Contact information, social links, and frequently asked questions.
 - [Privacy Policy](https://www.nithresults.xyz/privacy): How we collect, use, and protect user data.
 

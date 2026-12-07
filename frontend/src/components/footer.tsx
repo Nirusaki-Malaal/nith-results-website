@@ -9,6 +9,7 @@ function Footer() {
         <nav className="footer-nav-row" aria-label="Footer navigation">
           <Link to="/">Home</Link>
           <Link to="/about">About</Link>
+          <Link to="/faq">FAQ</Link>
           <Link to="/contact">Contact</Link>
           <Link to="/privacy">Privacy Policy</Link>
         </nav>
