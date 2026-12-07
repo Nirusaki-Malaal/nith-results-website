@@ -7,14 +7,14 @@ function Privacy() {
     <div className="app-container" itemScope itemType="https://schema.org/WebPage">
       <Seo
         title="Privacy Policy"
-        description="Privacy Policy for NITH Results. Learn how we collect, use, and protect your data when you browse NIT Hamirpur student results on nithresults.xyz."
+        description="Read the NITH Results privacy policy to learn what data we collect, how it is used and how we protect visitors checking NIT Hamirpur results."
         path="/privacy"
       />
       <Header
         backButton
         kicker="Legal"
         title={<>Privacy <strong>Policy</strong></>}
-        subtitle="Last updated: January 2025"
+        subtitle="Last updated: December 2026"
       />
       <main id="main-content" className="content-page" style={{ padding: '0 var(--page-gutter)' }}>
         <article className="content-card" style={{ maxWidth: '800px', margin: '2rem auto', padding: '2rem', borderRadius: 'var(--radius-xl)', background: 'var(--card-bg)', border: '1px solid var(--md-sys-color-outline-variant)' }}>
@@ -26,13 +26,7 @@ function Privacy() {
           <p style={{ lineHeight: '1.6', marginBottom: '1rem' }}>We may collect information that you voluntarily provide when you contact us via email, or report issues and provide feedback.</p>
           
           <h3 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Automatically Collected Information</h3>
-          <p style={{ lineHeight: '1.6', marginBottom: '0.5rem' }}>When you visit our website, we may automatically collect certain information, including:</p>
-          <ul style={{ lineHeight: '1.8', marginBottom: '1.5rem', paddingLeft: '1.2rem' }}>
-            <li><strong>Device Information:</strong> Browser type, operating system, device type</li>
-            <li><strong>Usage Data:</strong> Pages visited, time spent on pages, click patterns</li>
-            <li><strong>IP Address:</strong> For security and analytics purposes</li>
-            <li><strong>Cookies:</strong> Small data files stored on your device for functionality</li>
-          </ul>
+          <p style={{ lineHeight: '1.6', marginBottom: '1.5rem' }}>We do not run third-party analytics or advertising trackers. Our hosting provider may process standard server logs, including your IP address, browser type, requested URL and timestamp, to keep the site secure and reliable.</p>
           
           <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>How We Use Your Information</h2>
           <ul style={{ lineHeight: '1.8', marginBottom: '1.5rem', paddingLeft: '1.2rem' }}>
@@ -48,15 +42,14 @@ function Privacy() {
           <p style={{ lineHeight: '1.6', marginBottom: '1.5rem' }}>We implement appropriate technical and organizational security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. However, please note that no method of transmission over the Internet or electronic storage is 100% secure.</p>
           
           <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Third-Party Services</h2>
-          <p style={{ lineHeight: '1.6', marginBottom: '1.5rem' }}>Our website may use third-party services that collect, monitor, and analyze data:</p>
+          <p style={{ lineHeight: '1.6', marginBottom: '1.5rem' }}>Our website relies on a small number of services:</p>
           <ul style={{ lineHeight: '1.8', marginBottom: '1.5rem', paddingLeft: '1.2rem' }}>
-            <li><strong>Google Analytics:</strong> To understand website usage and improve our services</li>
-            <li><strong>Google Fonts:</strong> To display custom fonts</li>
-            <li><strong>Chart.js:</strong> For rendering performance graphs</li>
+            <li><strong>Vercel:</strong> Hosting and standard server logs for security and reliability</li>
+            <li><strong>Google Fonts:</strong> Font delivery; Google may receive your IP address when fonts load</li>
           </ul>
           
-          <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Cookies</h2>
-          <p style={{ lineHeight: '1.6', marginBottom: '1.5rem' }}>We use cookies and similar tracking technologies to enhance your experience: essential cookies for core functionality, preference cookies to remember settings (like dark mode), and analytics cookies to understand visitor interactions.</p>
+          <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Cookies and Local Storage</h2>
+          <p style={{ lineHeight: '1.6', marginBottom: '1.5rem' }}>We do not use advertising or analytics cookies. We use your browser's local storage to remember your theme preference and to cache result summaries for up to 24 hours so repeat visits load faster. You can clear this data at any time from your browser settings.</p>
           
           <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Student Data</h2>
           <p style={{ lineHeight: '1.6', marginBottom: '0.5rem' }}>Our website displays academic result data for NIT Hamirpur students. This data:</p>

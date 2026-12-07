@@ -6,8 +6,8 @@ function About() {
   return (
     <div className="app-container" itemScope itemType="https://schema.org/WebPage">
       <Seo
-        title="About NITH Results"
-        description="Learn about NITH Results — the unofficial NIT Hamirpur student results portal. Features, available branches, technology stack and our mission to make result checking seamless."
+        title="About NITH Results – NIT Hamirpur Results Portal"
+        description="Learn how NITH Results helps NIT Hamirpur students check semester results, SGPA, CGPA, branch ranks and toppers. Free, unofficial and mobile-friendly."
         path="/about"
       />
       <Header
@@ -59,7 +59,7 @@ function About() {
           <h2 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Technology Stack</h2>
           <p style={{ lineHeight: '1.6', marginBottom: '0' }}>Built with modern web technologies for optimal performance:</p>
           <ul style={{ lineHeight: '1.8', paddingLeft: '1.2rem' }}>
-            <li>Backend: Python Flask</li>
+            <li>Backend: Python FastAPI</li>
             <li>Database: MongoDB</li>
             <li>Frontend: React, TypeScript</li>
             <li>Charts: Chart.js</li>

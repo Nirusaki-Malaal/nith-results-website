@@ -1,6 +1,6 @@
 # NITH Results
 
-> An unofficial NIT Hamirpur student results portal for browsing semester results, SGPA, CGPA, branch-wise rankings and performance analytics.
+> An unofficial NIT Hamirpur student results portal for browsing semester results, SGPA, CGPA, branch-wise rankings and performance analytics. Canonical URL: https://www.nithresults.xyz/
 
 ## About
 
@@ -50,6 +50,6 @@ NITH Results (nithresults.xyz) is an unofficial result portal for students of th
 
 ## Contact
 
-- Email: nirusakimalaal@gmail.com
+- Email: contact@nithresults.xyz
 - GitHub: https://github.com/nirusaki-malaal
 - Website: https://www.nithresults.xyz

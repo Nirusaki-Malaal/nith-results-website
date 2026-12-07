@@ -2,6 +2,7 @@ import { useEffect, useState, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import Footer from '../components/footer';
 import Header from '../components/header';
+import HomeSeoContent from '../components/home-seo-content';
 import LoadingOverlay from '../components/loading-overlay';
 import Pagination from '../components/pagination';
 import SearchPanel from '../components/search-panel';
@@ -11,6 +12,7 @@ import StudentGrid from '../components/student-grid';
 import StudentResultsModal, { type EnrichedStudent } from '../components/student-results-modal';
 import StudentCard from '../components/student-card';
 import { fetchSummaries, fetchStudentDetail } from '../services/students';
+import { SITE_DESCRIPTION, SITE_TITLE, SITE_YEAR } from '../config/site';
 import type { Student, StudentSummary } from '../types/student';
 
 const BRANCH_CODES: Record<string, string> = {
@@ -232,14 +234,18 @@ function Home() {
   return (
     <div className="app-container" itemScope itemType="https://schema.org/WebPage">
       <Seo
-        title="NITH Results | NIT Hamirpur Student Results Portal"
-        description="Check NIT Hamirpur student results, SGPA, CGPA, rankings, and analytics. Unofficial portal for B.Tech and Dual Degree programs."
+        title={SITE_TITLE}
+        description={SITE_DESCRIPTION}
         path="/"
         roll={rollParam || undefined}
       />
       <LoadingOverlay visible={isOverlayLoading} />
       <a className="skip-link" href="#main-content">Skip to results</a>
-      <Header />
+      <Header
+        kicker="NITH Results Portal"
+        title={<>NIT Hamirpur <strong>Results</strong> {SITE_YEAR}</>}
+        subtitle="Check B.Tech and Dual Degree results, SGPA and CGPA — search by roll number or name."
+      />
       <main id="main-content">
         <SearchPanel
           query={debouncedQuery}
@@ -301,6 +307,7 @@ function Home() {
           totalPages={totalPages}
           onPageChange={handlePageChange}
         />
+        <HomeSeoContent />
       </main>
       <Footer />
       <StudentResultsModal

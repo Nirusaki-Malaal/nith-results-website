@@ -1,0 +1,89 @@
+.seo-content {
+  padding: 3.5rem var(--page-gutter) 4.5rem;
+  background: var(--footer-surface);
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.seo-content-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.seo-content h2 {
+  margin: 0 0 0.85rem;
+  color: var(--md-sys-color-on-surface);
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  line-height: 1.3;
+}
+
+.seo-content h2:not(:first-child) {
+  margin-top: 2.25rem;
+}
+
+.seo-content p,
+.seo-content li {
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.seo-content p {
+  margin: 0 0 1rem;
+}
+
+.seo-content ol,
+.seo-content ul {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+.seo-content a {
+  color: var(--md-sys-color-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.seo-content a:hover {
+  text-decoration: underline;
+}
+
+.seo-faq {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.seo-faq-item {
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--radius-l);
+  background: var(--card-bg);
+}
+
+.seo-faq-item h3 {
+  margin: 0 0 0.4rem;
+  color: var(--md-sys-color-on-surface);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.seo-faq-item p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.seo-content-note {
+  margin-top: 1.75rem;
+}
+
+@media (max-width: 640px) {
+  .seo-content {
+    padding: 2.5rem var(--page-gutter) 3rem;
+  }
+
+  .seo-content h2:not(:first-child) {
+    margin-top: 1.75rem;
+  }
+}
