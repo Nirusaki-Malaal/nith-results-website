@@ -2,7 +2,6 @@ import { lazy, Suspense, useEffect, useState, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import Footer from '../components/footer';
 import Header from '../components/header';
-import HomeSeoContent from '../components/home-seo-content';
 import LoadingOverlay from '../components/loading-overlay';
 import Pagination from '../components/pagination';
 import SearchPanel from '../components/search-panel';
@@ -310,7 +309,6 @@ function Home() {
           totalPages={totalPages}
           onPageChange={handlePageChange}
         />
-        <HomeSeoContent />
       </main>
       <Footer />
       {isModalOpen && (
