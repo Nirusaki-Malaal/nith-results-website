@@ -9,8 +9,10 @@ type SeoProps = {
 };
 
 const SITE = 'NITH Results';
-const BASE = typeof window !== 'undefined' ? window.location.origin : 'https://nithresults.xyz';
-const CANONICAL_BASE = 'https://nithresults.xyz';
+// Keep every canonical/OG URL on the primary www host. The apex domain
+// (nithresults.xyz) 308-redirects to www, so non-www URLs are not canonical.
+const BASE = 'https://www.nithresults.xyz';
+const CANONICAL_BASE = 'https://www.nithresults.xyz';
 
 function Seo({ title, description, path, type = 'website', roll }: SeoProps) {
   const fullTitle = path === '/' ? title : `${title} | ${SITE}`;

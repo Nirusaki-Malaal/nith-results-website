@@ -2,7 +2,7 @@
 
 /* TEAM */
 Creator: Nirusaki
-Site: https://nithresults.xyz
+Site: https://www.nithresults.xyz
 Contact: nirusakimalaal@gmail.com
 GitHub: https://github.com/nirusaki-malaal
 Location: Hamirpur, Himachal Pradesh, India

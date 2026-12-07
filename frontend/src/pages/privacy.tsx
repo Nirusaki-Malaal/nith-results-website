@@ -74,7 +74,7 @@ function Privacy() {
           <p style={{ lineHeight: '1.6', marginBottom: '0' }}>If you have any questions about this Privacy Policy, please contact us at:</p>
           <ul style={{ lineHeight: '1.8', paddingLeft: '1.2rem' }}>
             <li><strong>Email:</strong> contact@nithresults.xyz</li>
-            <li><strong>Website:</strong> https://nithresults.xyz</li>
+            <li><strong>Website:</strong> https://www.nithresults.xyz</li>
           </ul>
         </article>
       </main>
