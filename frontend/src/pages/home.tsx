@@ -1,4 +1,4 @@
-import { useEffect, useState, useMemo } from 'react';
+import { lazy, Suspense, useEffect, useState, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import Footer from '../components/footer';
 import Header from '../components/header';
@@ -9,11 +9,14 @@ import SearchPanel from '../components/search-panel';
 import Seo from '../components/seo';
 import Statistics from '../components/statistics';
 import StudentGrid from '../components/student-grid';
-import StudentResultsModal, { type EnrichedStudent } from '../components/student-results-modal';
+import type { EnrichedStudent } from '../components/student-results-modal';
 import StudentCard from '../components/student-card';
 import { fetchSummaries, fetchStudentDetail } from '../services/students';
 import { SITE_DESCRIPTION, SITE_TITLE, SITE_YEAR } from '../config/site';
 import type { Student, StudentSummary } from '../types/student';
+
+// The result modal pulls in Chart.js, so keep it out of the initial bundle.
+const StudentResultsModal = lazy(() => import('../components/student-results-modal'));
 
 const BRANCH_CODES: Record<string, string> = {
   BAR: 'Architecture',
@@ -310,19 +313,23 @@ function Home() {
         <HomeSeoContent />
       </main>
       <Footer />
-      <StudentResultsModal
-        isOpen={isModalOpen}
-        onClose={() => {
-          if (searchParams.has('roll')) {
-            const newParams = new URLSearchParams(searchParams);
-            newParams.delete('roll');
-            setSearchParams(newParams, { replace: true });
-          }
-        }}
-        student={selectedStudent}
-        branchName={selectedStudent ? selectedStudent.computed.branchFull : ''}
-        isLoadingDetails={isLoadingDetails}
-      />
+      {isModalOpen && (
+        <Suspense fallback={null}>
+          <StudentResultsModal
+            isOpen={isModalOpen}
+            onClose={() => {
+              if (searchParams.has('roll')) {
+                const newParams = new URLSearchParams(searchParams);
+                newParams.delete('roll');
+                setSearchParams(newParams, { replace: true });
+              }
+            }}
+            student={selectedStudent}
+            branchName={selectedStudent ? selectedStudent.computed.branchFull : ''}
+            isLoadingDetails={isLoadingDetails}
+          />
+        </Suspense>
+      )}
     </div>
   );
 }
