@@ -23,6 +23,10 @@
       "dest": "api/index.py"
     },
     {
+      "src": "/sitemaps.xml",
+      "dest": "/sitemap.xml"
+    },
+    {
       "handle": "filesystem"
     },
     {
